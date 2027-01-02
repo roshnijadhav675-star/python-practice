@@ -14,13 +14,6 @@ Python fundamentals practice: variables, strings, lists, tuples, conditionals, C
   - Student Performance, Eligibility, Scholarship & Fee Analyzer
 
 
-## Known Issues / TODO
-
-- [ ] Fix casing mismatches in the student analyzer (`Student_name` vs. `student_name`, `attendance_percentage` vs. `attendance`, `number_of_backlogs` vs. `backlogs`).
-- [ ] Track `scholarship` as a numeric discount percentage before calculating `final_fees`.
-- [ ] Change `sub5 > 35` to `sub5 >= 35` and grade checks from `total_marks` to `percentage`.
-- [ ] Add division-by-zero checks (`b == 0`) in the CLI calculator.
-
 
 
 
